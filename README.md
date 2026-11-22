@@ -6,12 +6,14 @@
 <p>
   <a href="https://www.linkedin.com/in/v-tinev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-v--tinev-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://onescan.menu"><img alt="OneScan Menu" src="https://img.shields.io/badge/Live-onescan.menu-ff7a45?style=flat-square"></a>
+  <a href="https://wordtavern.app"><img alt="WordTavern" src="https://img.shields.io/badge/Live-wordtavern.app-ff7a45?style=flat-square"></a>
   <a href="https://rtr-engineering.com"><img alt="RTR Engineering" src="https://img.shields.io/badge/Live-rtr--engineering.com-ff7a45?style=flat-square"></a>
 </p>
 
 I build web products end to end: interface, API, database and deployment. Lately that means multilingual SaaS, client sites, trading and data tools, and AI apps that run on local models instead of someone else's cloud.
 
 - **Shipping** [OneScan Menu](https://onescan.menu): QR menus, reservations and kitchen-to-table ordering for restaurants
+- **Shipping** [WordTavern](https://wordtavern.app): multiplayer word games for the browser and Discord
 - **Building** a self-hosted AI hub with agents, memory and MCP tools
 - **Based** in Bulgaria, working in English and Bulgarian
 
@@ -21,6 +23,13 @@ I build web products end to end: interface, API, database and deployment. Lately
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/onescan-dark.svg">
     <img alt="OneScan Menu: multi-tenant SaaS for restaurants with QR menus, reservations and kitchen-to-table ordering" src="assets/onescan-light.svg" width="98.5%">
+  </picture>
+</a>
+
+<a href="https://wordtavern.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wordtavern-dark.svg">
+    <img alt="WordTavern: free multiplayer word games in the browser and as a Discord Activity, in English and Bulgarian" src="assets/wordtavern-light.svg" width="98.5%">
   </picture>
 </a>
 
@@ -43,7 +52,45 @@ I build web products end to end: interface, API, database and deployment. Lately
   </picture>
 </p>
 
-<sub>Tin AI Hub, Neural Trader and PriceWatch live in private repos. Happy to walk through any of them.</sub>
+<sub>WordTavern, Tin AI Hub, Neural Trader and PriceWatch live in private repos. Happy to walk through any of them.</sub>
+
+## Screenshots
+
+<details>
+<summary><b>WordTavern</b> - hub, Fivefold and a Spellbrew duel (live site)</summary>
+<br>
+<img alt="WordTavern hub with the Discord Activity banner and daily challenges" src="assets/screens/wordtavern/hub.jpg" width="100%">
+<img alt="A Fivefold round with three guesses" src="assets/screens/wordtavern/fivefold.jpg" width="49%">
+<img alt="Spellbrew practice duel against the Bramble bot" src="assets/screens/wordtavern/brew.jpg" width="49%">
+<p align="center">
+  <img alt="WordTavern hub on a phone" src="assets/screens/wordtavern/m-hub.jpg" width="24%">
+  <img alt="Fivefold on a phone" src="assets/screens/wordtavern/m-fivefold.jpg" width="24%">
+</p>
+</details>
+
+<details>
+<summary><b>Tin AI Hub</b> - chat with a local legal agent and its knowledge collections (demo data)</summary>
+<br>
+<img alt="Tin AI Hub chat answering a labour law question from the local corpus" src="assets/screens/tin-ai-hub/chat.jpg" width="100%">
+<img alt="Knowledge collections with versioned law documents" src="assets/screens/tin-ai-hub/knowledge.jpg" width="76%">
+<img alt="Tin AI Hub chat on a phone" src="assets/screens/tin-ai-hub/m-chat.jpg" width="22%">
+</details>
+
+<details>
+<summary><b>Neural Trader</b> - dashboard and backtests (demo mode, simulated prices)</summary>
+<br>
+<img alt="Neural Trader overview with five voting strategies" src="assets/screens/neural-trader/hero.jpg" width="100%">
+<img alt="Live dashboard overview in demo mode" src="assets/screens/neural-trader/overview.jpg" width="49%">
+<img alt="Backtest replay of a trading day" src="assets/screens/neural-trader/backtest.jpg" width="49%">
+</details>
+
+<details>
+<summary><b>PriceWatch</b> - store promotions, price history and the property market</summary>
+<br>
+<img alt="This week's promotions from supermarkets and DIY stores" src="assets/screens/pricewatch/promotions.jpg" width="100%">
+<img alt="Price history for a graphics card across stores" src="assets/screens/pricewatch/product.jpg" width="49%">
+<img alt="Property market analytics" src="assets/screens/pricewatch/analytics.jpg" width="49%">
+</details>
 
 ## Stack
 

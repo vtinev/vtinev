@@ -33,6 +33,20 @@ HERO = dict(slug="onescan", name="OneScan Menu", tag="SaaS · live", live=True,
             stack=["Next.js", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "next-intl"],
             qr="qr-onescan.json")
 
+# Second wide card, right below the hero. Instead of another QR it shows a
+# small Fivefold board in the game's own colours (hit / near / miss on navy).
+GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=True,
+             link="wordtavern.app",
+             lines=["Free multiplayer word games in the browser and as",
+                    "a Discord Activity: 8 games, rooms, daily puzzles.",
+                    "English and Bulgarian, with its own dictionary."],
+             stack=["Next.js", "TypeScript", "WebSockets", "SQLite", "Discord SDK", "Docker"],
+             board=[("CRANE", "xnxxx"), ("SHORT", "nxnnx"), ("LORDS", "xhhhh"),
+                    ("WORDS", "hhhhh"), ("", "")])
+
+# WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
+TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
+
 # The 2x2 grid below it, in reading order.
 PROJECTS = [
     dict(slug="tin-ai-hub", name="Tin AI Hub", tag="self-hosted",
@@ -154,18 +168,49 @@ def header(t):
     return svg(w, h, "Vasil Tinev, full-stack web developer", body)
 
 
-def hero(p, t):
-    w, h = 900, 250
+def qr_tile(p, t, tx, ty, tile):
     rows = json.loads((OUT / p["qr"]).read_text())
-    n, quiet = len(rows), 2
-    tile, pad = 186, 14
+    n, quiet, pad = len(rows), 2, 14
     cell = (tile - 2 * pad) / (n + 2 * quiet)
-    tx, ty = w - 32 - tile, (h - tile) // 2
     # QR stays dark-on-white in both themes so phones can always scan it.
     mods = "".join(
         f'<rect x="{tx + pad + (x + quiet) * cell:.2f}" y="{ty + pad + (y + quiet) * cell:.2f}" '
         f'width="{cell + 0.05:.2f}" height="{cell + 0.05:.2f}"/>'
         for y, r in enumerate(rows) for x, v in enumerate(r) if v == "1")
+    return (f'<rect x="{tx}" y="{ty}" width="{tile}" height="{tile}" rx="14" fill="#ffffff" stroke="{t["border"]}"/>\n'
+            f'  <g fill="#14181f">{mods}</g>')
+
+
+def board_tile(p, t, tx, ty, tile):
+    """Five-letter guess board on navy; tiles pop in row by row, last row waits."""
+    pad, gap = 15, 4
+    size = (tile - 2 * pad - 4 * gap) / 5
+    out = [f'<rect x="{tx}" y="{ty}" width="{tile}" height="{tile}" rx="14" fill="#0b1424" stroke="{t["border"]}"/>']
+    for r, (word, marks) in enumerate(p["board"]):
+        for c in range(5):
+            x, y = tx + pad + c * (size + gap), ty + pad + r * (size + gap)
+            if not word:
+                out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{size:.1f}" height="{size:.1f}" rx="5" '
+                           f'fill="none" stroke="#27395a" stroke-width="1.5"/>')
+                continue
+            fill, ink = TILES[marks[c]]
+            out.append(
+                f'<g class="cell" style="animation-delay:{r * 0.35 + c * 0.07:.2f}s">'
+                f'<rect x="{x:.1f}" y="{y:.1f}" width="{size:.1f}" height="{size:.1f}" rx="5" fill="{fill}"/>'
+                f'<text x="{x + size / 2:.1f}" y="{y + size / 2 + 6:.1f}" text-anchor="middle" font-family="{MONO}" '
+                f'font-size="17" font-weight="700" fill="{ink}">{word[c]}</text></g>')
+    # Blinking caret in the empty row, like a game waiting for the next guess.
+    r = len(p["board"]) - 1
+    cx, cy = tx + pad + size / 2 - 1, ty + pad + r * (size + gap) + 7
+    out.append(f'<rect class="cursor" x="{cx:.1f}" y="{cy:.1f}" width="2" height="{size - 14:.1f}" fill="#f5b94a"/>')
+    return "\n  ".join(out)
+
+
+def hero(p, t):
+    w, h = 900, 250
+    tile = 186
+    tx, ty = w - 32 - tile, (h - tile) // 2
+    art = qr_tile(p, t, tx, ty, tile) if p.get("qr") else board_tile(p, t, tx, ty, tile)
     body = f'''{frame(w, h, t, "0.0", "0.0")}
   {eyebrow(32, 46, p, t)}
   <text x="32" y="90" font-family="{SANS}" font-size="30" font-weight="700" fill="{t["text"]}" letter-spacing="-0.5">{escape(p["name"])}</text>
@@ -173,8 +218,7 @@ def hero(p, t):
   {arrow(tx - 36, 34, t)}
   {lines(32, 126, p["lines"], t, size=16.5, step=25)}
   {pills(32, 196, p["stack"], t)}
-  <rect x="{tx}" y="{ty}" width="{tile}" height="{tile}" rx="14" fill="#ffffff" stroke="{t["border"]}"/>
-  <g fill="#14181f">{mods}</g>'''
+  {art}'''
     return svg(w, h, f'{p["name"]}: {" ".join(p["lines"])}', body)
 
 
@@ -202,7 +246,8 @@ def icon_block():
 
 for name, t in THEMES.items():
     (OUT / f"header-{name}.svg").write_text(header(t))
-    (OUT / f"{HERO['slug']}-{name}.svg").write_text(hero(HERO, t))
+    for p in (HERO, GAMES):
+        (OUT / f"{p['slug']}-{name}.svg").write_text(hero(p, t))
     for p in PROJECTS:
         (OUT / f"{p['slug']}-{name}.svg").write_text(card(p, t))
 
