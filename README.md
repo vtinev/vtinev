@@ -35,8 +35,8 @@ I build web products end to end: interface, API, database and deployment. Lately
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tin-ai-hub-dark.svg">
-    <img alt="Tin AI Hub: private mobile AI hub on local models" src="assets/tin-ai-hub-light.svg" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/local-ai-hub-dark.svg">
+    <img alt="Local AI Hub: private mobile AI hub on local models" src="assets/local-ai-hub-light.svg" width="49%">
   </picture>
   <a href="https://rtr-engineering.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rtr-dark.svg">
@@ -52,7 +52,7 @@ I build web products end to end: interface, API, database and deployment. Lately
   </picture>
 </p>
 
-<sub>WordTavern, Tin AI Hub, Neural Trader and PriceWatch live in private repos. Happy to walk through any of them.</sub>
+<sub>WordTavern, Local AI Hub, Neural Trader and PriceWatch live in private repos. Happy to walk through any of them.</sub>
 
 ## Screenshots
 
@@ -69,11 +69,11 @@ I build web products end to end: interface, API, database and deployment. Lately
 </details>
 
 <details>
-<summary><b>Tin AI Hub</b> - chat with a local legal agent and its knowledge collections (demo data)</summary>
+<summary><b>Local AI Hub</b> - chat with a local legal agent and its knowledge collections (demo data)</summary>
 <br>
-<img alt="Tin AI Hub chat answering a labour law question from the local corpus" src="assets/screens/tin-ai-hub/chat.jpg" width="100%">
-<img alt="Knowledge collections with versioned law documents" src="assets/screens/tin-ai-hub/knowledge.jpg" width="76%">
-<img alt="Tin AI Hub chat on a phone" src="assets/screens/tin-ai-hub/m-chat.jpg" width="22%">
+<img alt="Local AI Hub chat answering a labour law question from the local corpus" src="assets/screens/local-ai-hub/chat.png" width="100%">
+<img alt="Knowledge collections with versioned law documents" src="assets/screens/local-ai-hub/knowledge.png" width="76%">
+<img alt="Local AI Hub chat on a phone" src="assets/screens/local-ai-hub/m-chat.png" width="22%">
 </details>
 
 <details>

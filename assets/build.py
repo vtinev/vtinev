@@ -49,7 +49,7 @@ TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "
 
 # The 2x2 grid below it, in reading order.
 PROJECTS = [
-    dict(slug="tin-ai-hub", name="Tin AI Hub", tag="self-hosted",
+    dict(slug="local-ai-hub", name="Local AI Hub", tag="self-hosted",
          lines=["Private mobile AI hub on local models.",
                 "Legal, coder and marketer agents with memory."],
          stack=["Hono", "Next.js", "pgvector", "MCP"]),
