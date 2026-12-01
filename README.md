@@ -38,7 +38,7 @@ I build web products end to end: interface, API, database and deployment. Lately
     <source media="(prefers-color-scheme: dark)" srcset="assets/local-ai-hub-dark.svg">
     <img alt="Local AI Hub: private mobile AI hub on local models" src="assets/local-ai-hub-light.svg" width="49%">
   </picture>
-  <a href="https://rtr-engineering.com"><picture>
+  <a href="https://rtr-engineering.com/en"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rtr-dark.svg">
     <img alt="RTR Engineering: company website with a CMS" src="assets/rtr-light.svg" width="49%">
   </picture></a>
