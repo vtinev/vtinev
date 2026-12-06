@@ -27,10 +27,10 @@ MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mo
 # The wide card at the top of the grid.
 HERO = dict(slug="onescan", name="OneScan Menu", tag="SaaS · live", live=True,
             link="onescan.menu",
-            lines=["Multi-tenant SaaS for restaurants: QR menus,",
-                   "table reservations and kitchen-to-table ordering.",
-                   "16 menu templates, in any language."],
-            stack=["Next.js", "PostgreSQL", "Drizzle", "Better Auth", "Stripe", "next-intl"],
+            lines=["Restaurant SaaS in production: QR menus, ordering,",
+                   "reservations, tables and staff. 16 menu designs,",
+                   "any language, and a live MCP connector for Claude."],
+            stack=["Next.js", "PostgreSQL", "Drizzle", "Stripe", "MCP", "next-intl"],
             qr="qr-onescan.json")
 
 # Second wide card, right below the hero. Instead of another QR it shows a
@@ -44,15 +44,25 @@ GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=Tru
              board=[("CRANE", "xnxxx"), ("SHORT", "nxnnx"), ("LORDS", "xhhhh"),
                     ("WORDS", "hhhhh"), ("", "")])
 
+# Third wide card: open source, so it links to the repo. Its tile is a price
+# history chart that steps down to a new low, like the app's own.
+PRICES = dict(slug="pricewatch", name="PriceWatch", tag="open source · MIT", live=True,
+              link="github.com/vtinev/pricewatch",
+              lines=["Self-hosted price, deal and property tracker. Search",
+                     "many stores at once, keep price history and get",
+                     "Telegram or push alerts when prices drop."],
+              stack=["FastAPI", "React", "SQLite", "Playwright", "Ollama", "Docker"],
+              chart=[480, 480, 470, 470, 452, 452, 446, 446, 430, 430, 412, 394])
+
 # WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
 TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
 
 # The 2x2 grid below it, in reading order.
 PROJECTS = [
     dict(slug="local-ai-hub", name="Local AI Hub", tag="self-hosted",
-         lines=["Private mobile AI hub on local models.",
-                "Legal, coder and marketer agents with memory."],
-         stack=["Hono", "Next.js", "pgvector", "MCP"]),
+         lines=["Private AI on local models: legal, marketing",
+                "and coding agents, Bulgarian RAG on BgGPT."],
+         stack=["Open WebUI", "Ollama", "n8n", "pgvector"]),
     dict(slug="rtr", name="RTR Engineering", tag="client · live", live=True, link=True,
          lines=["Company website for an engineering firm,",
                 "with a CMS the team edits themselves."],
@@ -61,20 +71,21 @@ PROJECTS = [
          lines=["Intraday and swing trading bot with backtests,",
                 "local-LLM checks and a live dashboard."],
          stack=["Node.js", "SQLite", "IBKR", "Docker"]),
-    dict(slug="pricewatch", name="PriceWatch", tag="self-hosted",
-         lines=["Tracks prices and store promotions, plus",
-                "second-hand and Bulgarian real estate."],
-         stack=["FastAPI", "React", "SQLite", "Playwright"]),
+    dict(slug="herdr", name="Herdr Setup", tag="open source", live=True, link=True,
+         lines=["Layout, themes and 10 native mods for",
+                "Herdr: live agents, plan limits, system load."],
+         stack=["JavaScript", "GPUI", "PowerShell"]),
 ]
 
 # Icons from skillicons.dev, in reading order. (id, tooltip)
 ICONS = [
-    ("ts", "TypeScript"), ("js", "JavaScript"),
-    ("react", "React"), ("nextjs", "Next.js"), ("tailwind", "Tailwind CSS"),
-    ("sass", "Sass / SCSS"), ("nodejs", "Node.js"), ("fastapi", "FastAPI"),
-    ("graphql", "GraphQL"), ("postgres", "PostgreSQL"), ("mongodb", "MongoDB"),
-    ("sqlite", "SQLite"), ("docker", "Docker"), ("cloudflare", "Cloudflare"),
-    ("linux", "Linux"), ("git", "Git"), ("jest", "Jest"),
+    ("react", "React"), ("ts", "TypeScript"), ("js", "JavaScript"),
+    ("angular", "Angular"), ("nextjs", "Next.js"), ("redux", "Redux"),
+    ("sass", "Sass / SCSS"), ("tailwind", "Tailwind CSS"), ("nodejs", "Node.js"),
+    ("java", "Java"), ("fastapi", "FastAPI"), ("graphql", "GraphQL"),
+    ("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("sqlite", "SQLite"),
+    ("docker", "Docker"), ("nginx", "Nginx"), ("vite", "Vite"), ("webpack", "Webpack"),
+    ("jest", "Jest"), ("git", "Git"), ("linux", "Linux"), ("cloudflare", "Cloudflare"),
 ]
 
 STYLE = """<style>
@@ -163,9 +174,9 @@ def header(t):
   <text x="56" y="92" font-family="{MONO}" font-size="18" fill="{t["muted"]}">~ $ whoami<tspan class="cursor" fill="{t["accent"]}"> ▍</tspan></text>
   <text x="54" y="160" font-family="{SANS}" font-size="62" font-weight="700" fill="{t["text"]}" letter-spacing="-1.5">Vasil Tinev</text>
   <rect x="56" y="182" width="72" height="5" rx="2.5" fill="url(#g)"/>
-  <text x="56" y="226" font-family="{SANS}" font-size="24" fill="{t["text"]}">Full-stack web developer</text>
-  <text x="56" y="258" font-family="{SANS}" font-size="18" fill="{t["muted"]}">Web products, SaaS and self-hosted AI tools</text>'''
-    return svg(w, h, "Vasil Tinev, full-stack web developer", body)
+  <text x="56" y="226" font-family="{SANS}" font-size="24" fill="{t["text"]}">Senior Software Engineer · Team Lead</text>
+  <text x="56" y="258" font-family="{SANS}" font-size="18" fill="{t["muted"]}">React, TypeScript, micro-frontends and AI integrations</text>'''
+    return svg(w, h, "Vasil Tinev, Senior Software Engineer and Team Lead", body)
 
 
 def qr_tile(p, t, tx, ty, tile):
@@ -206,11 +217,30 @@ def board_tile(p, t, tx, ty, tile):
     return "\n  ".join(out)
 
 
+def chart_tile(p, t, tx, ty, tile):
+    """Stepped price line falling to a dashed all-time low, with the low price marked."""
+    pad, top, bottom = 18, 46, 30
+    vals = p["chart"]
+    hi, lo = max(vals) + 10, min(vals) - 10
+    x = lambda i: tx + pad + i * (tile - 2 * pad) / (len(vals) - 1)
+    y = lambda v: ty + top + (hi - v) * (tile - top - bottom) / (hi - lo)
+    d = f"M{x(0):.1f} {y(vals[0]):.1f}" + "".join(f"H{x(i):.1f}V{y(v):.1f}" for i, v in enumerate(vals) if i)
+    ly = y(min(vals))
+    return f'''<rect x="{tx}" y="{ty}" width="{tile}" height="{tile}" rx="14" fill="#101a2e" stroke="{t["border"]}"/>
+  <text x="{tx + pad}" y="{ty + 30}" font-family="{MONO}" font-size="12" fill="#8fa3c4">PRICE · 28 DAYS</text>
+  <line x1="{tx + pad}" x2="{tx + tile - pad}" y1="{ly:.1f}" y2="{ly:.1f}" stroke="#3ddc84" stroke-width="1.2" stroke-dasharray="4 4" opacity=".7"/>
+  <path d="{d}" fill="none" stroke="#4d8dff" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle class="pulse" cx="{x(len(vals) - 1):.1f}" cy="{ly:.1f}" r="5" fill="#3ddc84"/>
+  <circle cx="{x(len(vals) - 1):.1f}" cy="{ly:.1f}" r="5" fill="#3ddc84"/>
+  <text x="{tx + tile - pad}" y="{ty + tile - 12}" text-anchor="end" font-family="{MONO}" font-size="14" font-weight="700" fill="#3ddc84">€{min(vals)} low</text>'''
+
+
 def hero(p, t):
     w, h = 900, 250
     tile = 186
     tx, ty = w - 32 - tile, (h - tile) // 2
-    art = qr_tile(p, t, tx, ty, tile) if p.get("qr") else board_tile(p, t, tx, ty, tile)
+    art = (qr_tile(p, t, tx, ty, tile) if p.get("qr") else chart_tile(p, t, tx, ty, tile) if p.get("chart")
+           else board_tile(p, t, tx, ty, tile))
     body = f'''{frame(w, h, t, "0.0", "0.0")}
   {eyebrow(32, 46, p, t)}
   <text x="32" y="90" font-family="{SANS}" font-size="30" font-weight="700" fill="{t["text"]}" letter-spacing="-0.5">{escape(p["name"])}</text>
@@ -246,7 +276,7 @@ def icon_block():
 
 for name, t in THEMES.items():
     (OUT / f"header-{name}.svg").write_text(header(t))
-    for p in (HERO, GAMES):
+    for p in (HERO, GAMES, PRICES):
         (OUT / f"{p['slug']}-{name}.svg").write_text(hero(p, t))
     for p in PROJECTS:
         (OUT / f"{p['slug']}-{name}.svg").write_text(card(p, t))
