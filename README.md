@@ -13,23 +13,6 @@
 
 I'm a senior software engineer with 6+ years in React and TypeScript, from agency client work to enterprise micro-frontends. At Dell Technologies I led a team of three and owned delivery for three products. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. I started as a graphic designer, and it still shows in how I build interfaces. Outside work I build and run my own products end to end.
 
-- **Open** to remote roles, available now
-- **Based** in Bulgaria, working in English (C2, Cambridge) and Bulgarian
-
-## Experience
-
-**Senior Software Engineer, Team Lead** · Dell Technologies · Sep 2022 - Nov 2026
-- Built the React micro-frontend template that 4 teams used for 6 apps. A new app joins the parent platform after a 5-minute setup.
-- Built a pre-sales micro-frontend from an empty repo as sole engineer, moving a monolith sales app onto another team's platform.
-- Built AI troubleshooting tools that read logs, find the root cause and propose a fix: 12 engineers on 4 teams have used them on 50+ incidents.
-- Kept test coverage above 95% (Jest, React Testing Library, Cypress, Selenium) and cut frontend onboarding from 3 weeks to 1.
-
-**Web Developer** · htmlBurger · Jul 2020 - Sep 2022
-- Shipped 100+ client sites and web apps in React, JavaScript and SCSS, several of them meeting WCAG AA and AAA.
-
-**Graphic Designer** · Freelance · Mar 2017 - Apr 2019
-- Completed 100+ design projects: infographics, posters, ads, broadcast graphics, labels and web design.
-
 ## Projects
 
 <a href="https://onescan.menu">
@@ -39,8 +22,6 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
   </picture>
 </a>
 
-<a href="https://onescan.menu"><img alt="OneScan Menu: the orders board, a QR menu on a phone and ordering from the table" src="assets/screens/onescan/showcase.jpg" width="100%"></a>
-
 <a href="https://wordtavern.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/wordtavern-dark.svg">
@@ -48,16 +29,12 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
   </picture>
 </a>
 
-<a href="https://wordtavern.app"><img alt="WordTavern hub with the Discord Activity banner and daily challenges" src="assets/screens/wordtavern/hub.jpg" width="100%"></a>
-
 <a href="https://github.com/vtinev/pricewatch">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/pricewatch-dark.svg">
     <img alt="PriceWatch: open-source, self-hosted price, deal and property tracker with price history and Telegram alerts" src="assets/pricewatch-light.svg" width="100%">
   </picture>
 </a>
-
-<a href="https://github.com/vtinev/pricewatch"><img alt="PriceWatch: offers from three stores, a price history chart, a price-drop alert, a property map and store promotions" src="assets/screens/pricewatch/overview.jpg" width="100%"></a>
 
 <p>
   <picture>

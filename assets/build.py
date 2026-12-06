@@ -3,7 +3,9 @@
 
 Edit the data below, then run:  python3 assets/build.py
 """
+import base64
 import json
+import struct
 import random
 import re
 from pathlib import Path
@@ -31,7 +33,7 @@ HERO = dict(slug="onescan", name="OneScan Menu", tag="SaaS · live", live=True,
                    "reservations, tables and staff. 16 menu designs,",
                    "any language, and a live MCP connector for Claude."],
             stack=["Next.js", "PostgreSQL", "Drizzle", "Stripe", "MCP", "next-intl"],
-            qr="qr-onescan.json")
+            qr="qr-onescan.json", shot="screens/onescan/showcase.jpg")
 
 # Second wide card, right below the hero. Instead of another QR it shows a
 # small Fivefold board in the game's own colours (hit / near / miss on navy).
@@ -42,7 +44,8 @@ GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=Tru
                     "English and Bulgarian, with its own dictionary."],
              stack=["Next.js", "TypeScript", "WebSockets", "SQLite", "Discord SDK", "Docker"],
              board=[("CRANE", "xnxxx"), ("SHORT", "nxnnx"), ("LORDS", "xhhhh"),
-                    ("WORDS", "hhhhh"), ("", "")])
+                    ("WORDS", "hhhhh"), ("", "")],
+             shot="screens/wordtavern/hub.jpg")
 
 # Third wide card: open source, so it links to the repo. Its tile is a price
 # history chart that steps down to a new low, like the app's own.
@@ -52,7 +55,8 @@ PRICES = dict(slug="pricewatch", name="PriceWatch", tag="open source · MIT", li
                      "many stores at once, keep price history and get",
                      "Telegram or push alerts when prices drop."],
               stack=["FastAPI", "React", "SQLite", "Playwright", "Ollama", "Docker"],
-              chart=[480, 480, 470, 470, 452, 452, 446, 446, 430, 430, 412, 394])
+              chart=[480, 480, 470, 470, 452, 452, 446, 446, 430, 430, 412, 394],
+              shot="screens/pricewatch/overview.jpg")
 
 # WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
 TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
@@ -235,10 +239,39 @@ def chart_tile(p, t, tx, ty, tile):
   <text x="{tx + tile - pad}" y="{ty + tile - 12}" text-anchor="end" font-family="{MONO}" font-size="14" font-weight="700" fill="#3ddc84">€{min(vals)} low</text>'''
 
 
+def jpeg_size(data):
+    """Width and height from a JPEG's start-of-frame marker."""
+    i = 2
+    while i < len(data):
+        marker, length = data[i + 1], struct.unpack(">H", data[i + 2:i + 4])[0]
+        if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+            h, w = struct.unpack(">HH", data[i + 5:i + 9])
+            return w, h
+        i += 2 + length
+    raise ValueError("no JPEG frame")
+
+
+def shot(p, t, w, y):
+    """The project's screenshot inside the same card, under its name and stack.
+    Embedded as data, since GitHub does not load images an SVG links to."""
+    data = (OUT / p["shot"]).read_bytes()
+    iw, ih = jpeg_size(data)
+    x, sw = 24, w - 48
+    sh = round(sw * ih / iw)
+    uri = "data:image/jpeg;base64," + base64.b64encode(data).decode()
+    return sh, f'''<clipPath id="shot"><rect x="{x}" y="{y}" width="{sw}" height="{sh}" rx="12"/></clipPath>
+  <image x="{x}" y="{y}" width="{sw}" height="{sh}" href="{uri}" clip-path="url(#shot)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="{x + 0.5}" y="{y + 0.5}" width="{sw - 1}" height="{sh - 1}" rx="12" fill="none" stroke="{t["border"]}"/>'''
+
+
 def hero(p, t):
     w, h = 900, 250
     tile = 186
     tx, ty = w - 32 - tile, (h - tile) // 2
+    pic = ""
+    if p.get("shot"):
+        sh, pic = shot(p, t, w, 246)
+        h = 246 + sh + 24
     art = (qr_tile(p, t, tx, ty, tile) if p.get("qr") else chart_tile(p, t, tx, ty, tile) if p.get("chart")
            else board_tile(p, t, tx, ty, tile))
     body = f'''{frame(w, h, t, "0.0", "0.0")}
@@ -248,7 +281,8 @@ def hero(p, t):
   {arrow(tx - 36, 34, t)}
   {lines(32, 126, p["lines"], t, size=16.5, step=25)}
   {pills(32, 196, p["stack"], t)}
-  {art}'''
+  {art}
+  {pic}'''
     return svg(w, h, f'{p["name"]}: {" ".join(p["lines"])}', body)
 
 
