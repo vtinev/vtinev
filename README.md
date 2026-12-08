@@ -8,7 +8,7 @@
   <img alt="Open to remote roles" src="https://img.shields.io/badge/Open_to-remote_roles-3ddc84?style=flat-square">
   <a href="https://onescan.menu"><img alt="OneScan Menu" src="https://img.shields.io/badge/Live-onescan.menu-ff7a45?style=flat-square"></a>
   <a href="https://wordtavern.app"><img alt="WordTavern" src="https://img.shields.io/badge/Live-wordtavern.app-ff7a45?style=flat-square"></a>
-  <a href="https://github.com/vtinev/pricewatch"><img alt="PriceWatch on GitHub" src="https://img.shields.io/badge/Open_source-PriceWatch-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/vtinev/dropkeep"><img alt="Dropkeep on GitHub" src="https://img.shields.io/badge/Open_source-Dropkeep-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
 I'm a senior software engineer with 6+ years in React and TypeScript, from agency client work to enterprise micro-frontends. At Dell Technologies I led a team of three and owned delivery for three products. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. I started as a graphic designer, and it still shows in how I build interfaces. Outside work I build and run my own products end to end.
@@ -29,10 +29,10 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
   </picture>
 </a>
 
-<a href="https://github.com/vtinev/pricewatch">
+<a href="https://github.com/vtinev/dropkeep">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pricewatch-dark.svg">
-    <img alt="PriceWatch: open-source, self-hosted price, deal and property tracker with price history and Telegram alerts" src="assets/pricewatch-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dropkeep-dark.svg">
+    <img alt="Dropkeep: open-source, self-hosted price, deal and property tracker with price history and Telegram alerts" src="assets/dropkeep-light.svg" width="100%">
   </picture>
 </a>
 
@@ -71,11 +71,11 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
 </details>
 
 <details>
-<summary><b>PriceWatch</b> - store promotions, price history and the property market</summary>
+<summary><b>Dropkeep</b> - store promotions, price history and the property market</summary>
 <br>
-<img alt="This week's promotions from supermarkets and DIY stores" src="assets/screens/pricewatch/promotions.jpg" width="100%">
-<img alt="Price history for a graphics card across stores" src="assets/screens/pricewatch/product.jpg" width="49%">
-<img alt="Property market analytics" src="assets/screens/pricewatch/analytics.jpg" width="49%">
+<img alt="This week's promotions from supermarkets and DIY stores" src="assets/screens/dropkeep/promotions.jpg" width="100%">
+<img alt="Price history for a graphics card across stores" src="assets/screens/dropkeep/product.jpg" width="49%">
+<img alt="Property market analytics" src="assets/screens/dropkeep/analytics.jpg" width="49%">
 </details>
 
 <details>

@@ -49,14 +49,14 @@ GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=Tru
 
 # Third wide card: open source, so it links to the repo. Its tile is a price
 # history chart that steps down to a new low, like the app's own.
-PRICES = dict(slug="pricewatch", name="PriceWatch", tag="open source · MIT", live=True,
-              link="github.com/vtinev/pricewatch",
+PRICES = dict(slug="dropkeep", name="Dropkeep", tag="open source · MIT", live=True,
+              link="github.com/vtinev/dropkeep",
               lines=["Self-hosted price, deal and property tracker. Search",
                      "many stores at once, keep price history and get",
                      "Telegram or push alerts when prices drop."],
               stack=["FastAPI", "React", "SQLite", "Playwright", "Ollama", "Docker"],
               chart=[480, 480, 470, 470, 452, 452, 446, 446, 430, 430, 412, 394],
-              shot="screens/pricewatch/overview.jpg")
+              shot="screens/dropkeep/overview.jpg")
 
 # WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
 TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
