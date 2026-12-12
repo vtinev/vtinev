@@ -49,7 +49,7 @@ GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=Tru
 
 # Third wide card: open source, so it links to the repo. Its tile is a price
 # history chart that steps down to a new low, like the app's own.
-PRICES = dict(slug="dropkeep", name="Dropkeep", tag="open source · MIT", live=True,
+PRICES = dict(slug="dropkeep", name="Dropkeep", tag="open source · AGPL-3.0", live=True,
               link="github.com/vtinev/dropkeep",
               lines=["Self-hosted price, deal and property tracker. Search",
                      "many stores at once, keep price history and get",
@@ -86,10 +86,11 @@ ICONS = [
     ("react", "React"), ("ts", "TypeScript"), ("js", "JavaScript"),
     ("angular", "Angular"), ("nextjs", "Next.js"), ("redux", "Redux"),
     ("sass", "Sass / SCSS"), ("tailwind", "Tailwind CSS"), ("nodejs", "Node.js"),
-    ("java", "Java"), ("fastapi", "FastAPI"), ("graphql", "GraphQL"),
+    ("java", "Java"), ("python", "Python"), ("fastapi", "FastAPI"), ("graphql", "GraphQL"),
     ("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("sqlite", "SQLite"),
     ("docker", "Docker"), ("nginx", "Nginx"), ("vite", "Vite"), ("webpack", "Webpack"),
-    ("jest", "Jest"), ("git", "Git"), ("linux", "Linux"), ("cloudflare", "Cloudflare"),
+    ("jest", "Jest"), ("vitest", "Vitest"), ("git", "Git"), ("githubactions", "GitHub Actions"),
+    ("ubuntu", "Ubuntu Server"), ("cloudflare", "Cloudflare"), ("gcp", "Google Cloud"),
 ]
 
 STYLE = """<style>

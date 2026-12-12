@@ -17,7 +17,7 @@
   </defs>
   <rect x="0.5" y="0.5" width="899" height="870" rx="16" fill="#11161d"/>
   <rect x="0.5" y="0.5" width="899" height="870" rx="16" fill="url(#glow)" stroke="#2a313c"/>
-  <circle class="pulse" cx="36" cy="42" r="4" fill="#ff7a45"/><circle cx="36" cy="42" r="4" fill="#ff7a45"/><text x="48" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#ff7a45">OPEN SOURCE · MIT</text>
+  <circle class="pulse" cx="36" cy="42" r="4" fill="#ff7a45"/><circle cx="36" cy="42" r="4" fill="#ff7a45"/><text x="48" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#ff7a45">OPEN SOURCE · AGPL-3.0</text>
   <text x="32" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Dropkeep</text>
   <text x="638" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#ff7a45">github.com/vtinev/dropkeep</text>
   <path d="M646 44L656 34M648 34H656V42" fill="none" stroke="#9198a1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>

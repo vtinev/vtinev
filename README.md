@@ -11,7 +11,7 @@
   <a href="https://github.com/vtinev/dropkeep"><img alt="Dropkeep on GitHub" src="https://img.shields.io/badge/Open_source-Dropkeep-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
-I'm a senior software engineer with 6+ years in React and TypeScript, from agency client work to enterprise micro-frontends. At Dell Technologies I led a team of three and owned delivery for three products. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. I started as a graphic designer, and it still shows in how I build interfaces. Outside work I build and run my own products end to end.
+I'm a self-taught senior software engineer and team lead with 6+ years building React applications, from agency client work to enterprise micro-frontends in TypeScript. At Dell Technologies I led a team of three, owned delivery for three products and built the micro-frontend template four teams adopted. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. I started as a graphic designer, and it still shows in how I build interfaces. Outside work I build and run my own products end to end, on Hetzner servers I manage behind Cloudflare.
 
 ## Projects
 
@@ -114,6 +114,7 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" alt="Node.js" title="Node.js" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img src="https://skillicons.dev/icons?i=java&theme=light" alt="Java" title="Java" width="44" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark"><img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python" title="Python" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&theme=dark"><img src="https://skillicons.dev/icons?i=fastapi&theme=light" alt="FastAPI" title="FastAPI" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=graphql&theme=dark"><img src="https://skillicons.dev/icons?i=graphql&theme=light" alt="GraphQL" title="GraphQL" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><img src="https://skillicons.dev/icons?i=postgres&theme=light" alt="PostgreSQL" title="PostgreSQL" width="44" height="44"></picture>
@@ -124,16 +125,20 @@ I'm a senior software engineer with 6+ years in React and TypeScript, from agenc
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vite&theme=dark"><img src="https://skillicons.dev/icons?i=vite&theme=light" alt="Vite" title="Vite" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=webpack&theme=dark"><img src="https://skillicons.dev/icons?i=webpack&theme=light" alt="Webpack" title="Webpack" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=jest&theme=dark"><img src="https://skillicons.dev/icons?i=jest&theme=light" alt="Jest" title="Jest" width="44" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest&theme=dark"><img src="https://skillicons.dev/icons?i=vitest&theme=light" alt="Vitest" title="Vitest" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark"><img src="https://skillicons.dev/icons?i=git&theme=light" alt="Git" title="Git" width="44" height="44"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark"><img src="https://skillicons.dev/icons?i=linux&theme=light" alt="Linux" title="Linux" width="44" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark"><img src="https://skillicons.dev/icons?i=githubactions&theme=light" alt="GitHub Actions" title="GitHub Actions" width="44" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ubuntu&theme=dark"><img src="https://skillicons.dev/icons?i=ubuntu&theme=light" alt="Ubuntu Server" title="Ubuntu Server" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=dark"><img src="https://skillicons.dev/icons?i=cloudflare&theme=light" alt="Cloudflare" title="Cloudflare" width="44" height="44"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&theme=dark"><img src="https://skillicons.dev/icons?i=gcp&theme=light" alt="Google Cloud" title="Google Cloud" width="44" height="44"></picture>
 </p>
 <!-- icons:end -->
 
 <p>
 <code>frontend</code>&nbsp; Micro-frontends · Module Federation · Storybook · Zustand · PWA · WCAG AA/AAA<br>
-<code>testing</code>&nbsp; Jest · React Testing Library · Cypress · Playwright · Selenium<br>
+<code>testing</code>&nbsp; Jest · Vitest · React Testing Library · Cypress · Playwright · Selenium<br>
 <code>ai</code>&nbsp; LLM integration · RAG · MCP · Ollama · LM Studio · n8n · Open WebUI<br>
+<code>infra</code>&nbsp; Hetzner VPS · Ubuntu Server · Cloudflare · GitHub Actions CI/CD · Google Cloud<br>
 <code>observability</code>&nbsp; Splunk · Dynatrace synthetic monitoring<br>
 <code>delivery</code>&nbsp; Team leadership · Technical specs · Architecture docs · Scrum
 </p>
