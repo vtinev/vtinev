@@ -58,6 +58,20 @@ PRICES = dict(slug="dropkeep", name="Dropkeep", tag="open source · AGPL-3.0", l
               chart=[480, 480, 470, 470, 452, 452, 446, 446, 430, 430, 412, 394],
               shot="screens/dropkeep/overview.jpg")
 
+# Fourth wide card: the phone app. Its tile is a tiny agent list with the
+# ones that need you on top, like the app's own "Needs you" tab.
+PHONE = dict(slug="pocket-herdr", name="pocket-herdr", tag="open source · Apache-2.0", live=True,
+             link="github.com/vtinev/pocket-herdr",
+             lines=["Android app to supervise coding agents on your own",
+                    "machines over SSH: every agent in one list, a chat",
+                    "for each, and safe answers in seconds."],
+             stack=["Flutter", "Dart", "Rust", "SSH", "Android"],
+             agents=[("Add rate limiting", "needs you", "#f5b94a"),
+                     ("Clean the build", "needs you", "#f5b94a"),
+                     ("Upgrade guide", "working", "#4d8dff"),
+                     ("Fix login crash", "done", "#3ddc84")],
+             shot="screens/pocket-herdr/hero.jpg")
+
 # WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
 TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
 
@@ -86,7 +100,7 @@ ICONS = [
     ("react", "React"), ("ts", "TypeScript"), ("js", "JavaScript"),
     ("angular", "Angular"), ("nextjs", "Next.js"), ("redux", "Redux"),
     ("sass", "Sass / SCSS"), ("tailwind", "Tailwind CSS"), ("nodejs", "Node.js"),
-    ("java", "Java"), ("python", "Python"), ("fastapi", "FastAPI"), ("graphql", "GraphQL"),
+    ("java", "Java"), ("fastapi", "FastAPI"), ("graphql", "GraphQL"),
     ("postgres", "PostgreSQL"), ("mongodb", "MongoDB"), ("sqlite", "SQLite"),
     ("docker", "Docker"), ("nginx", "Nginx"), ("vite", "Vite"), ("webpack", "Webpack"),
     ("jest", "Jest"), ("vitest", "Vitest"), ("git", "Git"), ("githubactions", "GitHub Actions"),
@@ -240,6 +254,24 @@ def chart_tile(p, t, tx, ty, tile):
   <text x="{tx + tile - pad}" y="{ty + tile - 12}" text-anchor="end" font-family="{MONO}" font-size="14" font-weight="700" fill="#3ddc84">€{min(vals)} low</text>'''
 
 
+def agents_tile(p, t, tx, ty, tile):
+    """Agent list in the app's colours: who needs you first, a pulse on each."""
+    pad = 16
+    out = [f'<rect x="{tx}" y="{ty}" width="{tile}" height="{tile}" rx="14" fill="#161412" stroke="{t["border"]}"/>',
+           f'<text x="{tx + pad}" y="{ty + 30}" font-family="{MONO}" font-size="12" fill="#a89f91">AGENTS · 4</text>']
+    for i, (name, state, col) in enumerate(p["agents"]):
+        y = ty + 46 + i * 34
+        loud = state == "needs you"
+        out.append(f'<rect x="{tx + 10}" y="{y}" width="{tile - 20}" height="28" rx="7" '
+                   f'fill="{"#2a2216" if loud else "#1f1c19"}" stroke="{col if loud else "#2c2925"}"/>')
+        dot = f'<circle cx="{tx + 22}" cy="{y + 14}" r="3.5" fill="{col}"/>'
+        if loud:
+            dot = f'<circle class="pulse" cx="{tx + 22}" cy="{y + 14}" r="3.5" fill="{col}"/>' + dot
+        out.append(dot)
+        out.append(f'<text x="{tx + 32}" y="{y + 18}" font-family="{SANS}" font-size="11.5" fill="#ece6dc">{escape(name)}</text>')
+    return "\n  ".join(out)
+
+
 def jpeg_size(data):
     """Width and height from a JPEG's start-of-frame marker."""
     i = 2
@@ -274,7 +306,7 @@ def hero(p, t):
         sh, pic = shot(p, t, w, 246)
         h = 246 + sh + 24
     art = (qr_tile(p, t, tx, ty, tile) if p.get("qr") else chart_tile(p, t, tx, ty, tile) if p.get("chart")
-           else board_tile(p, t, tx, ty, tile))
+           else agents_tile(p, t, tx, ty, tile) if p.get("agents") else board_tile(p, t, tx, ty, tile))
     body = f'''{frame(w, h, t, "0.0", "0.0")}
   {eyebrow(32, 46, p, t)}
   <text x="32" y="90" font-family="{SANS}" font-size="30" font-weight="700" fill="{t["text"]}" letter-spacing="-0.5">{escape(p["name"])}</text>
@@ -311,7 +343,7 @@ def icon_block():
 
 for name, t in THEMES.items():
     (OUT / f"header-{name}.svg").write_text(header(t))
-    for p in (HERO, GAMES, PRICES):
+    for p in (HERO, GAMES, PRICES, PHONE):
         (OUT / f"{p['slug']}-{name}.svg").write_text(hero(p, t))
     for p in PROJECTS:
         (OUT / f"{p['slug']}-{name}.svg").write_text(card(p, t))

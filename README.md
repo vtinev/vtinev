@@ -9,9 +9,8 @@
   <a href="https://onescan.menu"><img alt="OneScan Menu" src="https://img.shields.io/badge/Live-onescan.menu-ff7a45?style=flat-square"></a>
   <a href="https://wordtavern.app"><img alt="WordTavern" src="https://img.shields.io/badge/Live-wordtavern.app-ff7a45?style=flat-square"></a>
   <a href="https://github.com/vtinev/dropkeep"><img alt="Dropkeep on GitHub" src="https://img.shields.io/badge/Open_source-Dropkeep-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/vtinev/pocket-herdr"><img alt="pocket-herdr on GitHub" src="https://img.shields.io/badge/Open_source-pocket--herdr-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
 </p>
-
-I'm a self-taught senior software engineer and team lead with 6+ years building React applications, from agency client work to enterprise micro-frontends in TypeScript. At Dell Technologies I led a team of three, owned delivery for three products and built the micro-frontend template four teams adopted. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. I started as a graphic designer, and it still shows in how I build interfaces. Outside work I build and run my own products end to end, on Hetzner servers I manage behind Cloudflare.
 
 ## Projects
 
@@ -33,6 +32,13 @@ I'm a self-taught senior software engineer and team lead with 6+ years building 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/dropkeep-dark.svg">
     <img alt="Dropkeep: open-source, self-hosted price, deal and property tracker with price history and Telegram alerts" src="assets/dropkeep-light.svg" width="100%">
+  </picture>
+</a>
+
+<a href="https://github.com/vtinev/pocket-herdr">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pocket-herdr-dark.svg">
+    <img alt="pocket-herdr: open-source Android app to supervise coding agents on your own machines over SSH" src="assets/pocket-herdr-light.svg" width="100%">
   </picture>
 </a>
 
@@ -79,6 +85,14 @@ I'm a self-taught senior software engineer and team lead with 6+ years building 
 </details>
 
 <details>
+<summary><b>pocket-herdr</b> - themes, home screen widgets and mods</summary>
+<br>
+<a href="https://github.com/vtinev/pocket-herdr"><img alt="The agent list in six themes" src="assets/screens/pocket-herdr/themes.jpg" width="100%"></a>
+<img alt="Home screen widgets for agents and plan usage" src="assets/screens/pocket-herdr/widgets.jpg" width="49%">
+<img alt="A Plan Quotas mod page and the script that draws it" src="assets/screens/pocket-herdr/mods.jpg" width="49%">
+</details>
+
+<details>
 <summary><b>Local AI Hub</b> - a local legal agent and its knowledge collections (demo data)</summary>
 <br>
 <img alt="Local AI Hub chat answering a labour law question from the local corpus" src="assets/screens/local-ai-hub/chat.png" width="100%">
@@ -114,7 +128,6 @@ I'm a self-taught senior software engineer and team lead with 6+ years building 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" alt="Node.js" title="Node.js" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img src="https://skillicons.dev/icons?i=java&theme=light" alt="Java" title="Java" width="44" height="44"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark"><img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python" title="Python" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&theme=dark"><img src="https://skillicons.dev/icons?i=fastapi&theme=light" alt="FastAPI" title="FastAPI" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=graphql&theme=dark"><img src="https://skillicons.dev/icons?i=graphql&theme=light" alt="GraphQL" title="GraphQL" width="44" height="44"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><img src="https://skillicons.dev/icons?i=postgres&theme=light" alt="PostgreSQL" title="PostgreSQL" width="44" height="44"></picture>
