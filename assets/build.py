@@ -40,7 +40,7 @@ HERO = dict(slug="onescan", name="OneScan Menu", tag="SaaS · live", live=True,
 GAMES = dict(slug="wordtavern", name="WordTavern", tag="games · live", live=True,
              link="wordtavern.app",
              lines=["Free multiplayer word games in the browser and as",
-                    "a Discord Activity: 8 games, rooms, daily puzzles.",
+                    "a Discord Activity: 10 games, rooms, daily puzzles.",
                     "English and Bulgarian, with its own dictionary."],
              stack=["Next.js", "TypeScript", "WebSockets", "SQLite", "Discord SDK", "Docker"],
              board=[("CRANE", "xnxxx"), ("SHORT", "nxnnx"), ("LORDS", "xhhhh"),
@@ -60,22 +60,22 @@ PRICES = dict(slug="dropkeep", name="Dropkeep", tag="open source · AGPL-3.0", l
 
 # Fourth wide card: the phone app. Its tile is a tiny agent list with the
 # ones that need you on top, like the app's own "Needs you" tab.
-PHONE = dict(slug="pocket-herdr", name="pocket-herdr", tag="open source · Apache-2.0", live=True,
-             link="github.com/vtinev/pocket-herdr",
+PHONE = dict(slug="pocketdevdesk", name="PocketDevDesk", tag="open source · Apache-2.0", live=True,
+             link="github.com/vtinev/pocketdevdesk",
              lines=["Android app to supervise coding agents on your own",
-                    "machines over SSH: every agent in one list, a chat",
-                    "for each, and safe answers in seconds."],
+                    "machines over SSH: native chats, hold-to-approve",
+                    "commands, home screen widgets and mods."],
              stack=["Flutter", "Dart", "Rust", "SSH", "Android"],
              agents=[("Add rate limiting", "needs you", "#f5b94a"),
                      ("Clean the build", "needs you", "#f5b94a"),
                      ("Upgrade guide", "working", "#4d8dff"),
                      ("Fix login crash", "done", "#3ddc84")],
-             shot="screens/pocket-herdr/hero.jpg")
+             shot="screens/pocketdevdesk/hero.jpg")
 
 # WordTavern tile colours: (fill, letter). Same in both themes, like the QR.
 TILES = dict(h=("#3ddc84", "#04220f"), n=("#f5b94a", "#2a1a00"), x=("#2a3b58", "#d3e2f3"))
 
-# The 2x2 grid below it, in reading order.
+# The grid of small cards below it, in reading order.
 PROJECTS = [
     dict(slug="local-ai-hub", name="Local AI Hub", tag="self-hosted",
          lines=["Private AI on local models: legal, marketing",
@@ -90,9 +90,13 @@ PROJECTS = [
                 "local-LLM checks and a live dashboard."],
          stack=["Node.js", "SQLite", "IBKR", "Docker"]),
     dict(slug="herdr", name="Herdr Setup", tag="open source", live=True, link=True,
-         lines=["Layout, themes and 10 native mods for",
-                "Herdr: live agents, plan limits, system load."],
+         lines=["Layout, themes and 10 native mods for Herdr,",
+                "plus session resume and OpenCode on local LLMs."],
          stack=["JavaScript", "GPUI", "PowerShell"]),
+    dict(slug="pulsepad", name="PulsePad", tag="open source", live=True, link=True,
+         lines=["A game controller as a MIDI instrument: synth,",
+                "sampler, FX and a looper. Desktop app + plugin."],
+         stack=["Rust", "egui", "CLAP", "VST3"]),
 ]
 
 # Icons from skillicons.dev, in reading order. (id, tooltip)

@@ -9,7 +9,7 @@
   <a href="https://onescan.menu"><img alt="OneScan Menu" src="https://img.shields.io/badge/Live-onescan.menu-ff7a45?style=flat-square"></a>
   <a href="https://wordtavern.app"><img alt="WordTavern" src="https://img.shields.io/badge/Live-wordtavern.app-ff7a45?style=flat-square"></a>
   <a href="https://github.com/vtinev/dropkeep"><img alt="Dropkeep on GitHub" src="https://img.shields.io/badge/Open_source-Dropkeep-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/vtinev/pocket-herdr"><img alt="pocket-herdr on GitHub" src="https://img.shields.io/badge/Open_source-pocket--herdr-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/vtinev/pocketdevdesk"><img alt="PocketDevDesk on GitHub" src="https://img.shields.io/badge/Open_source-PocketDevDesk-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
 ## Projects
@@ -35,10 +35,10 @@
   </picture>
 </a>
 
-<a href="https://github.com/vtinev/pocket-herdr">
+<a href="https://github.com/vtinev/pocketdevdesk">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/pocket-herdr-dark.svg">
-    <img alt="pocket-herdr: open-source Android app to supervise coding agents on your own machines over SSH" src="assets/pocket-herdr-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pocketdevdesk-dark.svg">
+    <img alt="PocketDevDesk: open-source Android app to supervise coding agents on your own machines over SSH" src="assets/pocketdevdesk-light.svg" width="100%">
   </picture>
 </a>
 
@@ -49,7 +49,7 @@
   </picture>
   <a href="https://github.com/vtinev/herdr-setup"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/herdr-dark.svg">
-    <img alt="Herdr Setup: open-source layout, themes and 10 native mods for Herdr" src="assets/herdr-light.svg" width="49%">
+    <img alt="Herdr Setup: open-source layout, themes and 10 native mods for Herdr, plus session resume and OpenCode on local LLMs" src="assets/herdr-light.svg" width="49%">
   </picture></a>
   <a href="https://rtr-engineering.com/en"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rtr-dark.svg">
@@ -59,6 +59,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/neural-trader-dark.svg">
     <img alt="Neural Trader: intraday and swing trading bot" src="assets/neural-trader-light.svg" width="49%">
   </picture>
+  <a href="https://github.com/vtinev/pulsepad"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pulsepad-dark.svg">
+    <img alt="PulsePad: open-source app and CLAP/VST3 plugin that turns a game controller into a MIDI instrument" src="assets/pulsepad-light.svg" width="49%">
+  </picture></a>
 </p>
 
 <sub>OneScan, WordTavern, Local AI Hub and Neural Trader live in private repos. I'm happy to walk through any of them.</sub>
@@ -66,7 +70,7 @@
 ## More screenshots
 
 <details>
-<summary><b>WordTavern</b> - Fivefold and a Spellbrew duel, on desktop and phone</summary>
+<summary><b>WordTavern</b> - Fivefold and a Spellbrew duel, on desktop and phone (10 games, including the new Tug of Words and Quizard)</summary>
 <br>
 <img alt="A Fivefold round with three guesses" src="assets/screens/wordtavern/fivefold.jpg" width="49%">
 <img alt="Spellbrew practice duel against the Bramble bot" src="assets/screens/wordtavern/brew.jpg" width="49%">
@@ -85,11 +89,11 @@
 </details>
 
 <details>
-<summary><b>pocket-herdr</b> - themes, home screen widgets and mods</summary>
+<summary><b>PocketDevDesk</b> - themes, home screen widgets and mods</summary>
 <br>
-<a href="https://github.com/vtinev/pocket-herdr"><img alt="The agent list in six themes" src="assets/screens/pocket-herdr/themes.jpg" width="100%"></a>
-<img alt="Home screen widgets for agents and plan usage" src="assets/screens/pocket-herdr/widgets.jpg" width="49%">
-<img alt="A Plan Quotas mod page and the script that draws it" src="assets/screens/pocket-herdr/mods.jpg" width="49%">
+<a href="https://github.com/vtinev/pocketdevdesk"><img alt="The agent list in seven themes" src="assets/screens/pocketdevdesk/themes.jpg" width="100%"></a>
+<img alt="Home screen widgets for agents and plan usage" src="assets/screens/pocketdevdesk/widgets.jpg" width="49%">
+<img alt="Plan Quotas beside the JSON a disk usage script prints" src="assets/screens/pocketdevdesk/mods.jpg" width="49%">
 </details>
 
 <details>
@@ -104,6 +108,12 @@
 <summary><b>Herdr Setup</b> - the Amber Phosphor layout with live agents and subagents</summary>
 <br>
 <a href="https://github.com/vtinev/herdr-setup"><img alt="Amber Phosphor layout: spaces, live agents with their subagents and two agent terminals" src="assets/screens/herdr/amber-phosphor.jpg" width="100%"></a>
+</details>
+
+<details>
+<summary><b>PulsePad</b> - the standalone app with a DualSense mapped to synth, sampler and FX</summary>
+<br>
+<a href="https://github.com/vtinev/pulsepad"><img alt="PulsePad: loop strip, live controller drawing, pad bank, spectrum, inspector and the synth, filter, sampler and FX rack" src="assets/screens/pulsepad/app.jpg" width="100%"></a>
 </details>
 
 <details>
