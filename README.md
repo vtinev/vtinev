@@ -12,6 +12,29 @@
   <a href="https://github.com/vtinev/pocketdevdesk"><img alt="PocketDevDesk on GitHub" src="https://img.shields.io/badge/Open_source-PocketDevDesk-1f6feb?style=flat-square&logo=github&logoColor=white"></a>
 </p>
 
+Senior frontend engineer and team lead with 6+ years in React and TypeScript, most recently at Dell Technologies. Based in Bulgaria (EET), open to remote roles.
+
+<details>
+<summary><b>About and experience</b></summary>
+<br>
+
+Self-taught engineer who started as a graphic designer. My focus is frontend architecture, team delivery and putting AI to practical use in engineering. Outside work I build and run my own products end to end, on Hetzner servers I manage behind Cloudflare.
+
+**Senior Software Engineer, Team Lead** · Dell Technologies · Sep 2022 - Nov 2026
+- Led a team of three and owned delivery for three products.
+- Built the React micro-frontend template that 4 teams used for 6 apps. A new app joins the parent platform after a 5-minute setup.
+- Built a pre-sales micro-frontend from an empty repo as sole engineer, moving a monolith sales app onto another team's platform.
+- Built AI troubleshooting tools that read logs, find the root cause and propose a fix: 12 engineers on 4 teams have used them on 50+ incidents.
+- Kept test coverage above 95% (Jest, React Testing Library, Cypress, Selenium) and cut frontend onboarding from 3 weeks to 1.
+
+**Web Developer** · htmlBurger · Jul 2020 - Sep 2022
+- Shipped 100+ client sites and web apps in React, JavaScript and SCSS, several of them meeting WCAG AA and AAA.
+
+**Graphic Designer** · Freelance · Mar 2017 - Apr 2019
+- Completed 100+ design projects: infographics, posters, ads, broadcast graphics, labels and web design.
+
+</details>
+
 ## Projects
 
 <a href="https://onescan.menu">
